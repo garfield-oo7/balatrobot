@@ -1,3 +1,27 @@
+> **This is my fork of [coder/balatrobot](https://github.com/coder/balatrobot)**, a Balatro mod that serves a JSON-RPC API so that programs can play the real game. The project is the work of its [upstream authors](https://github.com/coder/balatrobot/graphs/contributors), and this fork's `main` has no code changes of mine. I use the fork for fixes I need when bots play the real game. My reinforcement learning work is in [balatro-rl](https://github.com/garfield-oo7/balatro-rl).
+
+### My work on this fork
+
+None of this is merged upstream. It is based on v1.5.2.
+
+- **[`fix/cash-out-stale-total`](https://github.com/garfield-oo7/balatrobot/tree/fix/cash-out-stale-total)**: from the second round of a run, an immediate `cash_out` could pay the previous round's total. The endpoints now wait for the current round's cash-out button. Includes a test over two rounds.
+- **[`local/luna-pass2`](https://github.com/garfield-oo7/balatrobot/tree/local/luna-pass2)**: the combined branch. On top of the fix above, it includes:
+    - replies that arrive after a client has timed out are dropped, so they no longer answer the next request;
+    - selling Invisible Joker no longer waits 30 seconds, and selling a joker under Verdant Leaf returns the updated state;
+    - the game state reports whether the current boss is disabled;
+    - Celestial packs that open on Black Hole no longer hang. This applies [upstream's own fix](https://github.com/coder/balatrobot/commit/d14210e) from `dev` to v1.5.2.
+
+### Pull requests I closed
+
+- [#245](https://github.com/coder/balatrobot/pull/245) added a `reroll_boss` endpoint. I closed it as a duplicate because upstream's `dev` branch already had one.
+- [#246](https://github.com/coder/balatrobot/pull/246) pinned the Ruff version in CI. I closed it myself the same day.
+
+I also reproduced the Black Hole hang on a real run and confirmed upstream's fix in [#199](https://github.com/coder/balatrobot/issues/199).
+
+The upstream README follows unchanged.
+
+---
+
 <div align="center">
   <h1>BalatroBot</h1>
   <p align="center">
