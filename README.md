@@ -1,4 +1,4 @@
-> **This is my fork of [coder/balatrobot](https://github.com/coder/balatrobot)**, a Balatro mod that serves a JSON-RPC API so that programs can play the real game. The project is the work of its [upstream authors](https://github.com/coder/balatrobot/graphs/contributors), and this fork's `main` has no code changes of mine. I use the fork for fixes I need when bots play the real game. My reinforcement learning work is in [balatro-rl](https://github.com/garfield-oo7/balatro-rl).
+> **This is my fork of [coder/balatrobot](https://github.com/coder/balatrobot)**, a Balatro mod that serves a JSON-RPC API so that programs can play the real game. The project is the work of its [upstream authors](https://github.com/coder/balatrobot/graphs/contributors), and this fork's `main` has no code changes of mine. I use the fork for fixes I need when bots play the real game. My reinforcement learning work is in [balatro_rl](https://github.com/garfield-oo7/balatro_rl).
 
 ### My work on this fork
 
